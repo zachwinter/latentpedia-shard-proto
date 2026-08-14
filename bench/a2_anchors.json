@@ -1,0 +1,28 @@
+{
+  "anchor_set": "A2",
+  "shard_id": 2,
+  "shard_selection_rationale": "node count 9,516,097 is closest to the median shard size (9,516,097); shard sizes [20044192, 14459630, 9516097, 9516097, 9516097, 9516097, 9516097, 9516097]",
+  "cluster_id": 35,
+  "cluster_size": 4770650,
+  "anchors": [
+    49706029,
+    83427749,
+    52458711
+  ],
+  "anchor_degrees": [
+    3269338,
+    728058,
+    448302
+  ],
+  "shard_node_counts": [
+    20044192,
+    14459630,
+    9516097,
+    9516097,
+    9516097,
+    9516097,
+    9516097,
+    9516097
+  ],
+  "rule": "median-sized shard -> largest Leiden community in it -> top-3 nodes by global degree (ties by ascending id)"
+}

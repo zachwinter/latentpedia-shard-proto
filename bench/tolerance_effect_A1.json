@@ -1,0 +1,228 @@
+{
+  "top_k": 25,
+  "decimal_places": 6,
+  "order_identical": true,
+  "first_order_divergence": null,
+  "values_match": false,
+  "missing_from_distributed": [],
+  "mismatches": [
+    {
+      "position": 8,
+      "node_id": 32623974,
+      "ground_truth": 0.0008745443199,
+      "distributed": 0.00087447380688
+    }
+  ],
+  "max_abs_delta": 2.5175815202005403e-07,
+  "rows": [
+    {
+      "position": 1,
+      "node_id": 0,
+      "ground_truth": 0.20218099983555,
+      "distributed": 0.202181251593702,
+      "abs_delta": 2.5175815202005403e-07,
+      "match_6dp": true
+    },
+    {
+      "position": 2,
+      "node_id": 22798254,
+      "ground_truth": 0.027696914322436,
+      "distributed": 0.027697070051572,
+      "abs_delta": 1.557291359997881e-07,
+      "match_6dp": true
+    },
+    {
+      "position": 3,
+      "node_id": 22827340,
+      "ground_truth": 0.002237137053408,
+      "distributed": 0.002237144601092,
+      "abs_delta": 7.547683999933191e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 4,
+      "node_id": 23125664,
+      "ground_truth": 0.001874669791317,
+      "distributed": 0.00187456440907,
+      "abs_delta": 1.053822469999216e-07,
+      "match_6dp": true
+    },
+    {
+      "position": 5,
+      "node_id": 22798345,
+      "ground_truth": 0.001830086063093,
+      "distributed": 0.001830097939981,
+      "abs_delta": 1.1876887999993924e-08,
+      "match_6dp": true
+    },
+    {
+      "position": 6,
+      "node_id": 1,
+      "ground_truth": 0.001772455665913,
+      "distributed": 0.001772469299122,
+      "abs_delta": 1.3633209000087076e-08,
+      "match_6dp": true
+    },
+    {
+      "position": 7,
+      "node_id": 22798805,
+      "ground_truth": 0.001132804522057,
+      "distributed": 0.001132812761045,
+      "abs_delta": 8.238988000088682e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 8,
+      "node_id": 32623974,
+      "ground_truth": 0.0008745443199,
+      "distributed": 0.00087447380688,
+      "abs_delta": 7.051302000008874e-08,
+      "match_6dp": false
+    },
+    {
+      "position": 9,
+      "node_id": 32747393,
+      "ground_truth": 0.00079860739962,
+      "distributed": 0.000798605236458,
+      "abs_delta": 2.1631620000014257e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 10,
+      "node_id": 32694535,
+      "ground_truth": 0.000787117597518,
+      "distributed": 0.000787111721217,
+      "abs_delta": 5.876300999941263e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 11,
+      "node_id": 22709570,
+      "ground_truth": 0.000603053395502,
+      "distributed": 0.000603055815823,
+      "abs_delta": 2.420321000042025e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 12,
+      "node_id": 22798865,
+      "ground_truth": 0.000588219079932,
+      "distributed": 0.000588222292916,
+      "abs_delta": 3.212983999949931e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 13,
+      "node_id": 32694538,
+      "ground_truth": 0.000562183601387,
+      "distributed": 0.000562179746494,
+      "abs_delta": 3.8548930000794485e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 14,
+      "node_id": 22821862,
+      "ground_truth": 0.000507765256318,
+      "distributed": 0.000507764943823,
+      "abs_delta": 3.124950000371954e-10,
+      "match_6dp": true
+    },
+    {
+      "position": 15,
+      "node_id": 22709571,
+      "ground_truth": 0.000500731343908,
+      "distributed": 0.000500733502103,
+      "abs_delta": 2.158194999991349e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 16,
+      "node_id": 22798255,
+      "ground_truth": 0.000461664410459,
+      "distributed": 0.000461665393958,
+      "abs_delta": 9.83499000013592e-10,
+      "match_6dp": true
+    },
+    {
+      "position": 17,
+      "node_id": 32725737,
+      "ground_truth": 0.000352017925763,
+      "distributed": 0.000351993771699,
+      "abs_delta": 2.4154063999999933e-08,
+      "match_6dp": true
+    },
+    {
+      "position": 18,
+      "node_id": 76696674,
+      "ground_truth": 0.000317371155023,
+      "distributed": 0.000317369245247,
+      "abs_delta": 1.9097759999938888e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 19,
+      "node_id": 67221848,
+      "ground_truth": 0.00030819060497,
+      "distributed": 0.000308182797914,
+      "abs_delta": 7.807055999993571e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 20,
+      "node_id": 49706029,
+      "ground_truth": 0.000303432537617,
+      "distributed": 0.000303393680216,
+      "abs_delta": 3.885740099997259e-08,
+      "match_6dp": true
+    },
+    {
+      "position": 21,
+      "node_id": 67711861,
+      "ground_truth": 0.000281806554239,
+      "distributed": 0.00028175021423,
+      "abs_delta": 5.6340009000027495e-08,
+      "match_6dp": true
+    },
+    {
+      "position": 22,
+      "node_id": 32694540,
+      "ground_truth": 0.000239506932707,
+      "distributed": 0.000239503779114,
+      "abs_delta": 3.153592999992306e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 23,
+      "node_id": 22709572,
+      "ground_truth": 0.000233217187757,
+      "distributed": 0.000233218299778,
+      "abs_delta": 1.1120209999950902e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 24,
+      "node_id": 32694542,
+      "ground_truth": 0.000230577985833,
+      "distributed": 0.000230576254877,
+      "abs_delta": 1.7309559999809185e-09,
+      "match_6dp": true
+    },
+    {
+      "position": 25,
+      "node_id": 67711862,
+      "ground_truth": 0.000223423100494,
+      "distributed": 0.000223374493322,
+      "abs_delta": 4.8607171999984775e-08,
+      "match_6dp": true
+    }
+  ],
+  "pass": false,
+  "distributed_file": "bench/ground_truth_A1.json",
+  "ground_truth_file": "bench/ground_truth_A1_tol1e-9.json",
+  "anchor_set": "A1_tol1e-9",
+  "anchors": [
+    0
+  ],
+  "ground_truth_tolerance": 1e-09,
+  "tolerance_warning": false
+}

@@ -1,0 +1,373 @@
+{
+  "anchor_set": "A2",
+  "anchors": [
+    49706029,
+    83427749,
+    52458711
+  ],
+  "db": "/Users/zach/Dev/wikidata-scale-test/wikidata.lbdb",
+  "shell": "/Users/zach/Dev/ladybug/build/relwithdebinfo/tools/shell/lbug",
+  "read_only": true,
+  "damping": "gds_default(0.85)",
+  "tolerance": 1e-09,
+  "top_n_requested": 50,
+  "timestamp_utc": "2026-08-14T04:36:07.433035+00:00",
+  "projection_ms": 6645.38,
+  "ppr_compile_ms": 8.75,
+  "ppr_execute_ms": 231676.92,
+  "session_wall_s": 238.9318778514862,
+  "returncode": 0,
+  "results": [
+    {
+      "position": 1,
+      "node_id": 49706029,
+      "score": 0.072349413841192,
+      "score_6dp": 0.072349,
+      "scaled_int": 72349413841192
+    },
+    {
+      "position": 2,
+      "node_id": 52458711,
+      "score": 0.070284009672611,
+      "score_6dp": 0.070284,
+      "scaled_int": 70284009672611
+    },
+    {
+      "position": 3,
+      "node_id": 83427749,
+      "score": 0.068828344926777,
+      "score_6dp": 0.068828,
+      "scaled_int": 68828344926777
+    },
+    {
+      "position": 4,
+      "node_id": 23125664,
+      "score": 0.009416254002301,
+      "score_6dp": 0.009416,
+      "scaled_int": 9416254002301
+    },
+    {
+      "position": 5,
+      "node_id": 32623974,
+      "score": 0.006098158312934,
+      "score_6dp": 0.006098,
+      "scaled_int": 6098158312934
+    },
+    {
+      "position": 6,
+      "node_id": 83188691,
+      "score": 0.005185948516211,
+      "score_6dp": 0.005186,
+      "scaled_int": 5185948516211
+    },
+    {
+      "position": 7,
+      "node_id": 22798254,
+      "score": 0.004354424484499,
+      "score_6dp": 0.004354,
+      "scaled_int": 4354424484499
+    },
+    {
+      "position": 8,
+      "node_id": 0,
+      "score": 0.003781677151768,
+      "score_6dp": 0.003782,
+      "scaled_int": 3781677151768
+    },
+    {
+      "position": 9,
+      "node_id": 71784994,
+      "score": 0.003054683865729,
+      "score_6dp": 0.003055,
+      "scaled_int": 3054683865729
+    },
+    {
+      "position": 10,
+      "node_id": 79298815,
+      "score": 0.002308140263076,
+      "score_6dp": 0.002308,
+      "scaled_int": 2308140263076
+    },
+    {
+      "position": 11,
+      "node_id": 83462019,
+      "score": 0.002205830120737,
+      "score_6dp": 0.002206,
+      "scaled_int": 2205830120737
+    },
+    {
+      "position": 12,
+      "node_id": 32725737,
+      "score": 0.00220272284223,
+      "score_6dp": 0.002203,
+      "scaled_int": 2202722842230
+    },
+    {
+      "position": 13,
+      "node_id": 51888931,
+      "score": 0.002164982493201,
+      "score_6dp": 0.002165,
+      "scaled_int": 2164982493201
+    },
+    {
+      "position": 14,
+      "node_id": 52015823,
+      "score": 0.00216385143889,
+      "score_6dp": 0.002164,
+      "scaled_int": 2163851438890
+    },
+    {
+      "position": 15,
+      "node_id": 52018136,
+      "score": 0.002163542355053,
+      "score_6dp": 0.002164,
+      "scaled_int": 2163542355053
+    },
+    {
+      "position": 16,
+      "node_id": 52945955,
+      "score": 0.002027857264898,
+      "score_6dp": 0.002028,
+      "scaled_int": 2027857264898
+    },
+    {
+      "position": 17,
+      "node_id": 85081325,
+      "score": 0.001997759588662,
+      "score_6dp": 0.001998,
+      "scaled_int": 1997759588662
+    },
+    {
+      "position": 18,
+      "node_id": 51351593,
+      "score": 0.00198948686801,
+      "score_6dp": 0.001989,
+      "scaled_int": 1989486868010
+    },
+    {
+      "position": 19,
+      "node_id": 83422230,
+      "score": 0.001833433502006,
+      "score_6dp": 0.001833,
+      "scaled_int": 1833433502006
+    },
+    {
+      "position": 20,
+      "node_id": 53937183,
+      "score": 0.001808821756423,
+      "score_6dp": 0.001809,
+      "scaled_int": 1808821756423
+    },
+    {
+      "position": 21,
+      "node_id": 83427708,
+      "score": 0.001698573508081,
+      "score_6dp": 0.001699,
+      "scaled_int": 1698573508081
+    },
+    {
+      "position": 22,
+      "node_id": 53290635,
+      "score": 0.001642437841091,
+      "score_6dp": 0.001642,
+      "scaled_int": 1642437841091
+    },
+    {
+      "position": 23,
+      "node_id": 53044221,
+      "score": 0.001638229384411,
+      "score_6dp": 0.001638,
+      "scaled_int": 1638229384411
+    },
+    {
+      "position": 24,
+      "node_id": 52559597,
+      "score": 0.001361188483207,
+      "score_6dp": 0.001361,
+      "scaled_int": 1361188483207
+    },
+    {
+      "position": 25,
+      "node_id": 83421859,
+      "score": 0.001328734782099,
+      "score_6dp": 0.001329,
+      "scaled_int": 1328734782099
+    },
+    {
+      "position": 26,
+      "node_id": 86461195,
+      "score": 0.001289058412101,
+      "score_6dp": 0.001289,
+      "scaled_int": 1289058412101
+    },
+    {
+      "position": 27,
+      "node_id": 53455774,
+      "score": 0.001243902921068,
+      "score_6dp": 0.001244,
+      "scaled_int": 1243902921068
+    },
+    {
+      "position": 28,
+      "node_id": 51372115,
+      "score": 0.001198357902824,
+      "score_6dp": 0.001198,
+      "scaled_int": 1198357902824
+    },
+    {
+      "position": 29,
+      "node_id": 53310528,
+      "score": 0.001198094482906,
+      "score_6dp": 0.001198,
+      "scaled_int": 1198094482906
+    },
+    {
+      "position": 30,
+      "node_id": 32721108,
+      "score": 0.001161373296748,
+      "score_6dp": 0.001161,
+      "scaled_int": 1161373296748
+    },
+    {
+      "position": 31,
+      "node_id": 52498618,
+      "score": 0.001159589747839,
+      "score_6dp": 0.00116,
+      "scaled_int": 1159589747839
+    },
+    {
+      "position": 32,
+      "node_id": 83422913,
+      "score": 0.001146354041549,
+      "score_6dp": 0.001146,
+      "scaled_int": 1146354041549
+    },
+    {
+      "position": 33,
+      "node_id": 55940215,
+      "score": 0.001119971128402,
+      "score_6dp": 0.00112,
+      "scaled_int": 1119971128402
+    },
+    {
+      "position": 34,
+      "node_id": 83794502,
+      "score": 0.001111420551546,
+      "score_6dp": 0.001111,
+      "scaled_int": 1111420551546
+    },
+    {
+      "position": 35,
+      "node_id": 78576500,
+      "score": 0.001036829361494,
+      "score_6dp": 0.001037,
+      "scaled_int": 1036829361494
+    },
+    {
+      "position": 36,
+      "node_id": 86501356,
+      "score": 0.001027183300782,
+      "score_6dp": 0.001027,
+      "scaled_int": 1027183300782
+    },
+    {
+      "position": 37,
+      "node_id": 79424780,
+      "score": 0.001023889867191,
+      "score_6dp": 0.001024,
+      "scaled_int": 1023889867191
+    },
+    {
+      "position": 38,
+      "node_id": 83274851,
+      "score": 0.000957163892712,
+      "score_6dp": 0.000957,
+      "scaled_int": 957163892712
+    },
+    {
+      "position": 39,
+      "node_id": 52737164,
+      "score": 0.000955363772605,
+      "score_6dp": 0.000955,
+      "scaled_int": 955363772605
+    },
+    {
+      "position": 40,
+      "node_id": 58484024,
+      "score": 0.000924399271446,
+      "score_6dp": 0.000924,
+      "scaled_int": 924399271446
+    },
+    {
+      "position": 41,
+      "node_id": 83423554,
+      "score": 0.000889268092928,
+      "score_6dp": 0.000889,
+      "scaled_int": 889268092928
+    },
+    {
+      "position": 42,
+      "node_id": 32694536,
+      "score": 0.000870702572061,
+      "score_6dp": 0.000871,
+      "scaled_int": 870702572061
+    },
+    {
+      "position": 43,
+      "node_id": 83423688,
+      "score": 0.00083902802826,
+      "score_6dp": 0.000839,
+      "scaled_int": 839028028260
+    },
+    {
+      "position": 44,
+      "node_id": 83257777,
+      "score": 0.000746213211653,
+      "score_6dp": 0.000746,
+      "scaled_int": 746213211653
+    },
+    {
+      "position": 45,
+      "node_id": 51386678,
+      "score": 0.000744986153785,
+      "score_6dp": 0.000745,
+      "scaled_int": 744986153785
+    },
+    {
+      "position": 46,
+      "node_id": 51423825,
+      "score": 0.000683162167339,
+      "score_6dp": 0.000683,
+      "scaled_int": 683162167339
+    },
+    {
+      "position": 47,
+      "node_id": 51394727,
+      "score": 0.000669709175533,
+      "score_6dp": 0.00067,
+      "scaled_int": 669709175533
+    },
+    {
+      "position": 48,
+      "node_id": 57358954,
+      "score": 0.000647741727843,
+      "score_6dp": 0.000648,
+      "scaled_int": 647741727843
+    },
+    {
+      "position": 49,
+      "node_id": 76694852,
+      "score": 0.000642837600131,
+      "score_6dp": 0.000643,
+      "scaled_int": 642837600131
+    },
+    {
+      "position": 50,
+      "node_id": 32747393,
+      "score": 0.000640578212353,
+      "score_6dp": 0.000641,
+      "scaled_int": 640578212353
+    }
+  ],
+  "script": "LOAD EXTENSION '/Users/zach/Dev/ladybug/extension/algo/build/libalgo.lbug_extension';\nCALL TIMEOUT=86400000;\nCALL PROJECT_GRAPH('G', ['wikidata_node'], ['wikidata_rel']);\nCALL GDS_PPR('G', [49706029, 83427749, 52458711], tolerance := 0.000000001) RETURN node.rowid AS node_id, rank AS score_6dp, cast(rank * 1000000000000000 AS INT64) AS scaled ORDER BY rank DESC LIMIT 50;\n"
+}

@@ -1,0 +1,10 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+fixtures/two_cliques/
+fixtures/random10k/
+server_logs/
+*.log
+*.nohup
+.DS_Store

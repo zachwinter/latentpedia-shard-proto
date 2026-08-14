@@ -1,0 +1,167 @@
+{
+  "sources": {
+    "shard_meta": "/Users/zach/Dev/latentpedia-shard-proto/data/shard_meta.json",
+    "coordinator": "data/coordinator_stats_A1.json",
+    "ground_truth": "/Users/zach/Dev/latentpedia-shard-proto/bench/ground_truth_A1_tol1e-9.json",
+    "comparison": "bench/verdict_A1.json"
+  },
+  "sharding": {
+    "k_shards": 8,
+    "leiden_communities": 295152,
+    "total_undirected_simple_edges": 744862512,
+    "cut_edges": 165595179,
+    "cut_fraction": 0.22231643602974074,
+    "leiden_wall_s": null,
+    "materialization_wall_s": null,
+    "extraction_wall_s": null,
+    "directed_edges_in_db": 766500000,
+    "nodes": 20044192
+  },
+  "exchange": {
+    "boundary_bytes_per_round": 1449258000.0,
+    "peak_round_bytes": 1449258000,
+    "total_boundary_bytes": 101448060000,
+    "full_graph_csr_bytes": 11917800192,
+    "bytes_per_round_over_full_graph": 0.12160448880262617,
+    "total_over_full_graph": 8.512314216183832,
+    "per_round_detail": [
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000,
+      1449258000
+    ]
+  },
+  "timing": {
+    "iterations": 70,
+    "distributed_wall_s": 3057.298251166,
+    "monolithic_ppr_s": 234.32445,
+    "monolithic_projection_s": 9.197569999999999,
+    "monolithic_total_s": 243.52202000000003,
+    "speedup_vs_monolithic_ppr": 0.07664428876398723
+  },
+  "accuracy": {
+    "anchor_set": "A1_tol1e-9",
+    "anchors": [
+      0
+    ],
+    "ground_truth_tolerance": 1e-09,
+    "top_k": 25,
+    "order_identical": true,
+    "values_match_6dp": true,
+    "max_abs_delta": 7.704947790898586e-14,
+    "verdict": true
+  },
+  "viewpoint_concentration": {
+    "total_mass_accounted": 1.000000000000484,
+    "per_shard": {
+      "0": {
+        "mass": 0.43439523870964164,
+        "fraction": 0.43439523870943136,
+        "nodes_with_mass": 20044192
+      },
+      "1": {
+        "mass": 0.03053750560390782,
+        "fraction": 0.030537505603893036,
+        "nodes_with_mass": 14459630
+      },
+      "2": {
+        "mass": 0.0475708148695987,
+        "fraction": 0.04757081486957567,
+        "nodes_with_mass": 9516097
+      },
+      "3": {
+        "mass": 0.05955275888113492,
+        "fraction": 0.059552758881106095,
+        "nodes_with_mass": 9516097
+      },
+      "4": {
+        "mass": 0.0705190197156276,
+        "fraction": 0.07051901971559346,
+        "nodes_with_mass": 9516097
+      },
+      "5": {
+        "mass": 0.17727068312950783,
+        "fraction": 0.177270683129422,
+        "nodes_with_mass": 9516097
+      },
+      "6": {
+        "mass": 0.1383291829543633,
+        "fraction": 0.13832918295429636,
+        "nodes_with_mass": 9516097
+      },
+      "7": {
+        "mass": 0.041824796136700634,
+        "fraction": 0.04182479613668039,
+        "nodes_with_mass": 9516097
+      }
+    },
+    "top_shard": "0",
+    "top_shard_fraction": 0.43439523870943136
+  }
+}
