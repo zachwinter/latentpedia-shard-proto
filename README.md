@@ -48,6 +48,12 @@ local sparse math; the distributed layer is one generic exchange (boundary mass,
 destination). The same exchange pattern covers the whole linear-algebra algorithm class —
 algorithms don't need porting, the exchange does, once.
 
+## Analysis notes
+
+[`NOTES.md`](NOTES.md) — coloring vs community detection (placement vs scheduling), why
+algorithms don't need per-language distributed rewrites (exchange patterns per algorithm
+class do), and the measured consequences of the message-passing + shared-memory hybrid.
+
 ## Four things that only broke at scale
 
 All fixtures were green the whole time; each of these appeared only on real shards:
